@@ -1,0 +1,2 @@
+Het concept voor mijn matching app is een app die gamers helpt met het vinden van andere gamers die soort gelijke interesses hebben. Met dit concept hoort het vinden van hulp of gewoon een gaming buddy makkelijker te worden. De gebruiker geven hun favoriete games aan en waar ze precies naar op zoek zijn (hulp, vrienden maken, etc) en de gebruiker krijgt resultaten terug op basis van deze specificaties.
+
