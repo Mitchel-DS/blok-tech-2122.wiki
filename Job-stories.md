@@ -1,4 +1,4 @@
-## Job stories
+# Job stories
 * Wanneer ik een profiel zie, wil ik het profiel kunnen inzien, zodat ik weet met wie ik te maken heb.
 * Wanneer ik een persoon heb gevonden die mijn voorkeur heeft, wil ik kunnen matchen, zodat ik in contact kan komen met deze persoon.
 * Wanneer ik hulp nodig hebt met een game, wil ik een post op de feed kunnen plaatsen, zodat ik kan aangeven waar ik naar op zoek ben en andere gebruikers hierop kunnen reageren.
