@@ -1,1 +1,1 @@
-# Editor used
+# Text Editor
