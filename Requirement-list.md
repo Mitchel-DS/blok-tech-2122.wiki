@@ -1,4 +1,4 @@
-## Requirements
+# Requirements
 * De gebruiker moet een account kunnen aanmaken.
 * De gebruiker moet het profiel kunnen aanpassen.
 * De gebruiker moet filters kunnen invoeren voor het zoeken.
