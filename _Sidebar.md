@@ -1,27 +1,27 @@
 ## Concept
 * [Ideas & Concept](https://github.com/Mitchel-DS/blok-tech/wiki/concept)
 * [Job Stories](https://github.com/Mitchel-DS/blok-tech/wiki/story)
-* [Requirements](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
-* [Interface](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
-* [Design & Styling](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
+* [Requirements](https://github.com/Mitchel-DS/blok-tech/wiki/requirements)
+* [Interface](https://github.com/Mitchel-DS/blok-tech/wiki/interface)
+* [Design & Styling](https://github.com/Mitchel-DS/blok-tech/wiki/design)
 
 ## Configuration
-* [Version Control](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
-* [Text Editor](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
+* [Version Control](https://github.com/Mitchel-DS/blok-tech/wiki/git)
+* [Text Editor](https://github.com/Mitchel-DS/blok-tech/wiki/editor)
 * [Command Line](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
-* [Coding standards](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
-* [Linters](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
-* [Deployment](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
+* [Coding standards](https://github.com/Mitchel-DS/blok-tech/wiki/standards)
+* [Linters](https://github.com/Mitchel-DS/blok-tech/wiki/linters)
+* [Deployment](https://github.com/Mitchel-DS/blok-tech/wiki/deployment)
 
 ## Server-side
-* [Templating engine](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
-* [Database structure](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
+* [Templating engine](https://github.com/Mitchel-DS/blok-tech/wiki/templating)
+* [Database structure](https://github.com/Mitchel-DS/blok-tech/wiki/database)
 
 ## Client-side
-* [JavaScript concepts](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
-* [Component](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
+* [JavaScript concepts](https://github.com/Mitchel-DS/blok-tech/wiki/javascript)
+* [Component](https://github.com/Mitchel-DS/blok-tech/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
-* [Progress](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
-* [Resources](https://github.com/Mitchel-DS/blok-tech/wiki/cli)
+* [Feedback](https://github.com/Mitchel-DS/blok-tech/wiki/feedback)
+* [Progress](https://github.com/Mitchel-DS/blok-tech/wiki/progress)
+* [Resources](https://github.com/Mitchel-DS/blok-tech/wiki/resources)
