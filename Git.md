@@ -1,1 +1,2 @@
 # Version Control
+Ik maak gebruik van GitHub. Hier was ik het meest bekend mee. Ik was al redenlijk bekend met de werking van git, maar met behulp van de les en medestudenten heb ik mij er wat meer in kunnen verdiepen en mijn GitHub pagina ook wat meer uitgebreid en verbeterd. Voor de meeste projecten neem ik gewoon aan; "Push na elke kleine (en werkende) verandering". 

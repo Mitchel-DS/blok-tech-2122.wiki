@@ -1,1 +1,2 @@
 # Text Editor
+Voor mij text editor maakte ik altijd al gebruik van Visual Studio Code sinds mijn vorige opleiding op ROC. Daar heb ik nooit problemen mee gehad en heb ik altijd fijn gevonden om mee te werken. Ook vind ik het heel nice dat er veel plug-ins en extentions zijn om je werk makkelijker te maken. 
