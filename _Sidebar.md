@@ -1,3 +1,6 @@
+# Introduction
+* [Home](https://github.com/Mitchel-DS/blok-tech/wiki/)
+
 ## Concept
 * [Ideas & Concept](https://github.com/Mitchel-DS/blok-tech/wiki/concept)
 * [Job Stories](https://github.com/Mitchel-DS/blok-tech/wiki/story)
