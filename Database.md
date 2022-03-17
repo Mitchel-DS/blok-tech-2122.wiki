@@ -1,1 +1,2 @@
 # Database
+Voor mijn database maak ik gebruik van MongoDB met daarbij de mongoosejs om makkelijker met behulp van models data naar het database te sturen. MongoDB heb ik gekozen, omdat het als suggestie werd gegeven tijdens de lessen en ik heb er niet al te veel problemen mee gehad.
