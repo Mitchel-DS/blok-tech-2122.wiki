@@ -5,6 +5,7 @@ FRONTEND —
 * MVC toepassen
 * Client side javascript toevoegen 
 * Documentatie is toevoegen
+* * client side javascipt
 
 TECH —
 * Linters, formatting
