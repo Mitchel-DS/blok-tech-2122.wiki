@@ -11,15 +11,14 @@ TECH —
 
 BACKEND —
 * Backend?
+
 ## A2
 FRONTEND —
-* Feature uitwerken (verzinnen)
-* Documentatie topic toevoegen
 * Misschien nog werken aan de frontend?
 
-TECH —
-
 BACKEND —
+* Feature uitwerken (verzinnen)
+* Documentatie topic toevoegen
 
 ### .ENV
 .ENV {
