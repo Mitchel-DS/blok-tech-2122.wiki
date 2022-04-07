@@ -4,13 +4,18 @@ FRONTEND —
 * Styling mag wel een likje verf krijgen 
 * MVC toepassen
 * Client side javascript toevoegen 
+* Documentatie is toevoegen
 
 TECH —
-* Linters 
+* Linters, formatting
 * Documentatie aanpassen/uitbreiden 
+* * Vergelijkingen maken 
+* * Technische onderzoek
+* * Flow uitwerken
+* * Sass
 
 BACKEND —
-* Backend?
+* Backend? niet nodig, maar kan wel wat meer verbeterd worden. (laatste prioriteit)
 
 ## A2
 FRONTEND —
