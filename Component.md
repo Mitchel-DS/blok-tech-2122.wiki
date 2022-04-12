@@ -11,3 +11,6 @@ Ik heb progressive enhancement toegepast door met javascript een form validation
 
 ## API
 In mijn applicatie maak ik gebruik van de API 'Notification API'. Deze API geeft de mogelijk om de gebruiker om toestemming te vragen om notifications te ontvangen. Omdat mijn app gebruikt maakt van een message board is het natuurlijk handig dat de gebruiker update krijgt door middel van notifcations. Het hoeft niet, maar als je er toestemming geeft maakt het, gebruiken van de app makkelijker.
+
+<img width="705" alt="Screenshot 2022-04-12 at 3 47 27 AM" src="https://user-images.githubusercontent.com/90356313/162862466-d18525c7-9e6e-43b5-9b10-2445885f0e55.png">
+
