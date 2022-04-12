@@ -6,7 +6,7 @@ Ik maak gebruik van GitHub. Hier was ik het meest bekend mee. Ik was al redenlij
 Ik ben vrij nieuw als het gaat om het gebruik van branches, dus naast de 'main' branch heb ik geen aparte branches gemaakt voor aparte features/updates.
 
 ### Commits 
-Bij het maken van commit hou ik altijd dezelfde structuur aan:
+Bij het maken van commit hou ik altijd dezelfde structuur aan:  
 [wat ik doe] (added, removed, updated, etc)  
 [wat ik dit doe in detail] (home view, login feature, broken button, etc)
 
