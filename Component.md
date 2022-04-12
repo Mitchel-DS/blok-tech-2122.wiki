@@ -3,6 +3,7 @@ Wat houdt progressive enhancement in mijn ogen in; progressive enhancement zorgt
 
 ## Application
 Ik heb progressive enhancement toegepast door met javascript een form validation uit te voeren op mijn form. Deze validation checkt of alle input velden wel zijn ingevuld en zo niet er een bericht onderaan komt te staan die aangeeft dat de velden ingevuld moeten worden. 
+
 <img width="401" alt="Screenshot 2022-04-12 at 3 45 42 AM" src="https://user-images.githubusercontent.com/90356313/162862281-45f5401a-be9e-4367-8271-09fe182afa0d.png">
 <img width="390" alt="Screenshot 2022-04-12 at 3 45 49 AM" src="https://user-images.githubusercontent.com/90356313/162862285-aa31daff-eb52-4ce6-ab57-fed639fdcba6.png">
 
