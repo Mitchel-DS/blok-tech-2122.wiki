@@ -7,7 +7,7 @@ Ik ben vrij nieuw als het gaat om het gebruik van branches, dus naast de 'main' 
 
 ### Commits 
 Bij het maken van commit hou ik altijd dezelfde structuur aan:
-[wat ik doe] (added, removed, updated, etc)
+[wat ik doe] (added, removed, updated, etc)  
 [wat ik dit doe in detail] (home view, login feature, broken button, etc)
 
 Example:
