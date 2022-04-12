@@ -15,3 +15,5 @@ toe te voegen aan je package.json file. Dit script kun je dan aanroepen elke kee
 npm run scss
 ```
 Wat dit doet is dat het een apart app.scss aanmaakt waar je deze versie van je styling in kunt maken. Dit zet scss automatisch op naar een script die waarschijnlijk in je static/public folder staat.
+<img width="1243" alt="Screenshot 2022-04-12 at 2 05 18 PM" src="https://user-images.githubusercontent.com/90356313/162958892-be18abb3-040e-4ac7-9296-00090e165cf5.png">
+
