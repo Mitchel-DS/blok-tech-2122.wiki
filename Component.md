@@ -1,2 +1,2 @@
-# Component
+# Progressive enhancement
 (?Unknown content?)

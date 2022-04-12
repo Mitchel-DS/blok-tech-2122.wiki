@@ -21,10 +21,9 @@
 * [Database structure](https://github.com/Mitchel-DS/blok-tech/wiki/database)
 
 ## Client-side
-* [JavaScript concepts](https://github.com/Mitchel-DS/blok-tech/wiki/javascript)
 * [Component](https://github.com/Mitchel-DS/blok-tech/wiki/component)
 
 ## Meta 
 * [Feedback](https://github.com/Mitchel-DS/blok-tech/wiki/feedback)
 * [Progress](https://github.com/Mitchel-DS/blok-tech/wiki/progress)
-* [Resources](https://github.com/Mitchel-DS/blok-tech/wiki/resources)
+* [Resources](https://github.com/Mitchel-DS/blok-tech/wiki/resources)s
