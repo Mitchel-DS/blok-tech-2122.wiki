@@ -22,4 +22,4 @@ Vim werd aanbevolen, maar na het bezoeken van de website haakte ik al snel af.
 ### Brackets 
 Op eerste oogopslag ziet het er heel nice uit. Heel fris en modern. Net als visual studio code biedt brackets een bepaald aantal extensions aan om werken makkelijker te maken. 
 
-Na het bezoeken van: https://stackshare.io/stackups/brackets-vs-visual-studio-code#:~:text=Brackets%20and%20Visual%20Studio%20Code,in%20picking%20Visual%20Studio%20Code. ben ik toch voor maar gewoon voor mijn eerste keuze gegaan.
+Na het bezoeken van: https://stackshare.io/stackups/brackets-vs-visual-studio-code#:~:text=Brackets%20and%20Visual%20Studio%20Code,in%20picking%20Visual%20Studio%20Code ben ik toch voor maar gewoon voor mijn eerste keuze gegaan.
