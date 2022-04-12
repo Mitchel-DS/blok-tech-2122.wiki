@@ -15,6 +15,7 @@
 * [Coding standards](https://github.com/Mitchel-DS/blok-tech/wiki/standards)
 * [Linters](https://github.com/Mitchel-DS/blok-tech/wiki/linters)
 * [Deployment](https://github.com/Mitchel-DS/blok-tech/wiki/deployment)
+* [Scss](https://github.com/Mitchel-DS/blok-tech/wiki/Sass)
 
 ## Server-side
 * [Templating engine](https://github.com/Mitchel-DS/blok-tech/wiki/templating)
