@@ -6,6 +6,8 @@ Zoals al eerder benoemd ben ik toch uiteindelijk gegaan voor [Heroku](heroku.com
 
 Heroku is HEEL makkelijk qua deployen. Ook vind ik de github intergratie geweldig. Je kunt je project deployen en gewoon je github blijven updaten en het zal automatisch ook je website updaten.
 
+<img width="1904" alt="Screenshot 2022-04-12 at 3 08 25 AM" src="https://user-images.githubusercontent.com/90356313/162858347-4c445c0b-fbc4-48e2-933e-e9c02dc04759.png">
+
 ## Alternatives 
 ### DigitalOcean 
 Zoals al eerder benoemd probeerde ik eerst DigitalOcean uit. Op eerste oogopslag leek het wel nice en ook met github education kreeg je 100eu toegoed om te gebruiken, maar zelf het claimen van dit tegoed was een moeite. Daarnaast crashed de site best vaak en duurt het laden van bepaalde content heel lang. Allemaal factoren die de deployment service minder aantrekkelijk hebben gemaakt.
