@@ -26,4 +26,4 @@
 ## Meta 
 * [Feedback](https://github.com/Mitchel-DS/blok-tech/wiki/feedback)
 * [Progress](https://github.com/Mitchel-DS/blok-tech/wiki/progress)
-* [Resources](https://github.com/Mitchel-DS/blok-tech/wiki/resources)s
+* [Resources](https://github.com/Mitchel-DS/blok-tech/wiki/resources)
